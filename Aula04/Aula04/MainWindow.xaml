@@ -1,0 +1,14 @@
+﻿<Window x:Class="Aula04.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Divisão Segura" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="EntradaA" HorizontalAlignment="Left" Margin="257,100,0,0" VerticalAlignment="Top" Width="183" Text=""/>
+
+        <TextBox x:Name="EntradaB" HorizontalAlignment="Left" Margin="257,140,0,0" VerticalAlignment="Top" Width="183" Text=""/>
+
+        <Button Content="Dividir" HorizontalAlignment="Left" Margin="257,190,0,0" VerticalAlignment="Top" Height="45" Width="183" Click="Button_Click"/>
+
+        <TextBox x:Name="Resultado" HorizontalAlignment="Left" Margin="257,250,0,0" VerticalAlignment="Top" Width="183" IsReadOnly="True" Background="#F0F0F0"/>
+    </Grid>
+</Window>
